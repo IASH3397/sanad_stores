@@ -242,3 +242,21 @@ app_license = "mit"
 # 	"Logging DocType Name": 30  # days to retain logs
 # }
 
+
+# scheduler_events = {
+#     "cron": {
+#         "*/5 * * * *": [
+#             "sanad_stores.erp_sync.sync_products_orders_from_django"
+#         ]
+#     }
+# }
+
+scheduler_events = {
+    "all": [
+        "sanad_stores.erp_sync.sync_products_orders_from_django"
+    ]
+}
+
+
+
+
